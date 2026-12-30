@@ -23,6 +23,7 @@ android {
     }
     buildFeatures {
         buildConfig = true
+        resValues = true
     }
     defaultConfig {
         buildConfigField "String", "APPLICATION_ID", "\"" + talkbackApplicationId + "\""
@@ -48,23 +49,23 @@ android {
 dependencies {
 
     // Google common
-    implementation 'com.google.guava:guava:33.5.0-jre'
-    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'com.google.guava:guava:33.8.0-jre'
+    implementation 'com.google.android.material:material:1.14.0'
 
     // Support library
-    implementation 'androidx.annotation:annotation:1.9.1'
-    implementation 'androidx.appcompat:appcompat:1.7.1'
-    implementation 'androidx.browser:browser:1.9.0'
-    implementation 'androidx.collection:collection:1.5.0'
-    implementation 'androidx.core:core:1.17.0'
-    implementation 'androidx.fragment:fragment:1.8.9'
+    implementation 'androidx.annotation:annotation:1.11.0'
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'androidx.browser:browser:1.10.0'
+    implementation 'androidx.collection:collection:1.7.0'
+    implementation 'androidx.core:core:1.18.0'
+    implementation 'androidx.fragment:fragment:1.9.2'
     implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
     implementation 'androidx.preference:preference:1.2.1'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
     implementation 'androidx.viewpager2:viewpager2:1.1.0'
 
     // Nullable
-    implementation 'org.checkerframework:checker-qual:3.52.0'
+    implementation 'org.checkerframework:checker-qual:4.5.0'
 
     // Auto-value
     implementation 'com.google.auto.value:auto-value-annotations:1.11.1'
